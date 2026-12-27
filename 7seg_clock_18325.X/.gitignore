@@ -1,0 +1,8 @@
+# MPLAB X local settings and generated files
+/build/
+/debug/
+/dist/
+/nbproject/private/
+/nbproject/Makefile-*.mk
+/nbproject/Makefile-genesis.properties
+/nbproject/Package-*.bash
